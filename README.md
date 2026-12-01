@@ -2,7 +2,7 @@
 
 A preview of what a Booksy barber would see if Trimmr sent them a prebuilt profile to claim.
 
-This is a **sample only**. Nobody was contacted. Opening the page and tapping **Claim my profile** goes to Trimmr sign-up.
+This is a **sample only**. Nobody was contacted. Opening the page and tapping **Unlock my profile** goes to Trimmr sign-up.
 
 Live preview: https://dcaptan6-arch.github.io/trimmr-claim-sample/
 
